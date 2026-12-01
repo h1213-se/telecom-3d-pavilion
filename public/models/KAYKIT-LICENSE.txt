@@ -1,0 +1,41 @@
+
+	KayKit : Adventurers Character Pack (1.0)
+
+	Created/distributed by Kay Lousberg (www.kaylousberg.com)
+	Creation date: 13/03/2023 09:00
+
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	This content is free to use in personal, educational and commercial projects.
+
+	Support me by using a brand resource provided in this pack or by crediting Kay Lousberg, www.kaylousberg.com (this is not mandatory)
+
+			------------------------------
+
+    This asset pack is here thanks to all the wonderful people who support KayKit on Patreon and those who buy our EXTRA or SOURCE packs on itch.io.
+
+	And a big, special thank you to my Super Supporters:
+
+	- Brian McBarron
+	- Silva
+
+
+
+			------------------------------
+
+
+	Patreon:  http://patreon.com/kaylousberg
+
+	Follow on Twitter for updates:
+	http://twitter.com/KayLousberg
+Source and model provenance:
+- Model: Rogue.glb from KayKit Character Pack: Adventurers (1.0), authored by Kay Lousberg.
+- Official public asset repository: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0
+- Source model path: addons/kaykit_character_pack_adventures/Characters/gltf/Rogue.glb
+- Official license/README in that repository: https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/main/LICENSE.txt
+- Official asset listing (CC0, GLTF and included animations): https://kaylousberg.itch.io/kaykit-adventurers
+
+The source GLB includes its texture and skeletal animation clips. The bundled file is retained unmodified; Character.tsx selects Idle, Walking_A and Jump_Full_Short. Attribution is not required by CC0; Kay Lousberg is credited here for provenance.
