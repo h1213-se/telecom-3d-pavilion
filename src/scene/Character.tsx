@@ -21,7 +21,7 @@ export interface CharacterState {
   visible: boolean
 }
 
-const MODEL = '/models/kaykit-rogue.glb'
+const MODEL = "models/kaykit-rogue.glb"
 
 export function Character({ stateRef }: { stateRef: MutableRefObject<CharacterState> }) {
   const rootRef = useRef<THREE.Group>(null)
